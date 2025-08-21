@@ -1,0 +1,16 @@
+# Arquivos e pastas a serem ignorados pelo Git
+
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Ambientes virtuais
+venv/
+.venv/
+
+# IDEs e configs locais
+.idea/
+.vscode/
+
+# Arquivos de sistema
+.DS_Store

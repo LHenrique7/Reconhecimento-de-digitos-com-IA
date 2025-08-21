@@ -1,0 +1,10 @@
+# Dependências principais
+numpy>=1.23.0
+matplotlib>=3.6.0
+scikit-learn>=1.2.0
+opencv-python>=4.7.0
+
+# Tkinter geralmente já vem instalado no Python
+# Caso falte em seu sistema, instale manualmente:
+# Linux (apt): sudo apt-get install python3-tk
+# Windows: já incluído no instalador oficial do Python
